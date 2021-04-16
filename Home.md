@@ -7,7 +7,7 @@ Our team created and designed a brand new magazine site, called Ovation Weekly, 
 
 Shilisha Lopez - 816008409, shilisha.lopez@my.uwi.edu
 
-Role: Website Coder, Fixed Issues with Code, assisted with Documentation, Video Editor
+Role: Website Coder, assisted with Documentation, Video Editor
 
 Emmanuel Forde - 816013143, emmanuel.forde@my.uwi.edu
 
