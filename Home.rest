@@ -95,10 +95,7 @@ Ovation Weekly has support for both Mac and Windows on applications such as Goog
 **Hosting **
 For hosting the website, we have used .000webhostapp.com. 000webhost is a free web hosting service that lets you set up a website with your own cPanel, PHP, and MySQL It functions just like a paid host – you can install WordPress and connect via FTP.
 
-**Assumptions **
-Content Addition - 
-Design and layout customization options -
-Hosting - 
+
 
 **Milestones**
 Purpose - The team carefully placed thought into what we wanted to do and how to properly execute it.
