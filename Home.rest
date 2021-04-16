@@ -39,7 +39,7 @@ Phase 3 - Add CMS integration
 Site Map
 ![](https://github.com/EForde20/Magazine_Project/blob/main/unnamed.png)
 
-Content Types
+Content Types-
 Pages
 Blog Posts 
 Header
@@ -72,6 +72,7 @@ Hierarchical - Categories
 Page Templates 
 
 Home Page 
+
 Blog Posts
 
 **Design**
