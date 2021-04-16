@@ -40,31 +40,31 @@ Site Map
 ![](https://github.com/EForde20/Magazine_Project/blob/main/unnamed.png)
 
 Content Types-
-Pages
-Blog Posts 
-Header
-Footer
-People 
-Content Type Data 
-Pages 
-Page Title 
-Page Content 
-Sub Pages 
-Posts
-Blogs and Posts
-Post Header
-Post Details
-Header 
-Website Name 
-Website Slogan 
-Footer 
-Archive Posts 
-List of Categories 
-Meta data 
-People
-Name 
-Email 
-Website 
+Pages,
+Blog Posts, 
+Header,
+Footer,
+People,
+Content Type Data, 
+Pages, 
+Page Title, 
+Page Content, 
+Sub Pages, 
+Posts,
+Blogs and Posts,
+Post Header,
+Post Details,
+Header, 
+Website Name, 
+Website Slogan, 
+Footer, 
+Archive Posts, 
+List of Categories, 
+Meta data, 
+People,
+Name, 
+Email, 
+Website, 
 Comments 
 
 **Taxonomies**
