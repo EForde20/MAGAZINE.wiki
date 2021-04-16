@@ -7,15 +7,15 @@ Our team created and designed a brand new magazine site, called Ovation Weekly, 
 
 Shilisha Lopez - 816008409, shilisha.lopez@my.uwi.edu
 
-Role: Website Coder, assisted with Documentation, Video Editor
+Role: Website Coder, assisted with Documentation
 
 Emmanuel Forde - 816013143, emmanuel.forde@my.uwi.edu
 
-Role: Website Coder, assisted with Documentation
+Role: Website Coder, assisted with Documentation, video editor
 
 Jonathan Hoyte - 816013096, jonathan.hoyte@my.uwi.edu
 
-Role: Documentation, Video 
+Role: Documentation, website coder
 
 
 **Goals**
@@ -106,7 +106,8 @@ Domain Selection - Selecting the most suitable domain which fitted with the purp
 Development - Using an imported magazine domain each feature was added step by step without a set deadline. 
 Testing - Testing consisted of checking the browser compatibility, URL functionality, responsiveness and accessibility.  
 Go Live - Once we were satisfied with the testing the last step was to go live. 
-Deadlines 
+
+ **Deadline**
 Submitting the website source code and going live had a deadline of 14th April 2021 with the documentation having a deadline of 16th April 2021. 
 
 
