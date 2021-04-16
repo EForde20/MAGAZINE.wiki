@@ -94,7 +94,7 @@ Ovation Weekly has full keyboard accessibility for those who are physically impa
 Ovation Weekly has support for both Mac and Windows on applications such as Google Chrome, Mozilla Firefox and Safari. It is also supported on mobile android devices such as phones and tablets. 
 
 **Hosting **
-For hosting the website, we have used .000webhostapp.com. 000webhost is a free web hosting service that lets you set up a website with your own cPanel, PHP, and MySQL It functions just like a paid host – you can install WordPress and connect via FTP.
+For hosting the website, we have used infinityfree 000webhost is a free web hosting service that lets you set up a website with your own cPanel, PHP, and MySQL It functions just like a paid host – you can install WordPress and connect via FTP.
 
 
 
